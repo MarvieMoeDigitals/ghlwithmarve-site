@@ -203,6 +203,17 @@ footer .wrap{padding-block:22px;border-top:1px solid #26366A}
 @media (max-width:560px){
   .top .right nav{display:none}
 }
+
+/* Writing portfolio section (green accent, links to /writing) */
+#writing .wcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+#writing .wcard{display:grid;gap:8px;align-content:start;padding:20px;border:1px solid var(--line);border-top:3px solid #3E8E63;border-radius:14px;background:var(--surface);text-decoration:none;transition:transform .18s ease,border-color .18s ease}
+#writing .wcard:hover{transform:translateY(-3px);border-color:#3E8E63}
+#writing .wcard small{font:500 .74rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#7FC79E}
+#writing .wcard span{color:var(--muted);font-size:.95rem}
+#writing .wcard em{font-style:normal;color:var(--gold);font-weight:600;font-size:.92rem;margin-top:4px}
+#writing .wbadge{color:#7FC79E;background:#13311F}
+@media (max-width:860px){#writing .wcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){#writing .wcards{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -212,7 +223,7 @@ footer .wrap{padding-block:22px;border-top:1px solid #26366A}
   <div class="wrap top">
     <span>Marvellous Oluwarotimi Emmanuel</span>
     <div class="right">
-      <nav aria-label="Sections"><a href="#services">Services</a><a href="#results">Results</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+      <nav aria-label="Sections"><a href="#services">Services</a><a href="#results">Results</a><a href="#writing">Writing</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
       <a class="btn primary" href="https://calendly.com/marve-marviemoedigitals/30min" target="_blank" rel="noopener">Book a call</a>
     </div>
   </div>
@@ -578,6 +589,28 @@ footer .wrap{padding-block:22px;border-top:1px solid #26366A}
     <p style="margin-top:20px;font-size:.88rem;color:var(--muted)">A concept built during the proposal stage, not a paid client project.</p>
   </div>
 </section>
+
+<section id="writing">
+  <div class="wrap">
+    <div class="case-head">
+      <p class="eyebrow">Writing portfolio · Animal welfare · Fundraising</p>
+      <h2>Words that move people to protect animals</h2>
+      <p>I'm an animal health graduate as well as an automation specialist, so I write the emails and documents that raise money for animal charities, not just the systems that send them. Here are four samples prepared for Animal Vanguard, an animal welfare charity I've worked with.</p>
+      <span class="badge wbadge">Writing samples</span>
+    </div>
+    <div class="wcards">
+      <a class="wcard" href="/writing#appeal"><small>01 · Email</small><h3>Donor appeal</h3><span>A year-end rabies vaccination appeal built around one dog's story and one clear ask.</span><em>Read the appeal →</em></a>
+      <a class="wcard" href="/writing#newsletter"><small>02 · Email</small><h3>Supporter newsletter</h3><span>A monthly update that thanks supporters and shows what their gifts did.</span><em>Read the newsletter →</em></a>
+      <a class="wcard" href="/writing#blog"><small>03 · Article</small><h3>Blog post on rabies</h3><span>An explainer for a general audience, with every figure from the World Health Organization.</span><em>Read the post →</em></a>
+      <a class="wcard" href="/writing#case"><small>04 · Funder document</small><h3>Case for support</h3><span>A one-page funder summary with the ask first and a budget tied to outputs.</span><em>Read the case →</em></a>
+    </div>
+    <div class="vh">
+      <p><a href="/writing" style="color:var(--gold);font-weight:600">Open the full writing portfolio →</a></p>
+    </div>
+    <p style="margin-top:20px;font-size:.88rem;color:var(--muted)">Stories, names and programme figures in the samples are illustrative. Rabies facts are from the World Health Organization.</p>
+  </div>
+</section>
+
 
 <section id="how">
   <div class="wrap">
